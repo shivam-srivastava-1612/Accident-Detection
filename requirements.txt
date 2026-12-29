@@ -1,0 +1,14 @@
+ipykernel
+numpy==2.2.6
+pandas
+scikit-learn
+seaborn
+plotly
+matplotlib
+imbalanced-learn
+joblib
+streamlit
+tensorflow==2.22.1
+kaggle
+keras_tuner
+tensorboard
